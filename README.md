@@ -88,7 +88,7 @@ Encontrou um erro ou tem uma ideia? Abra uma [issue](../../issues) contando a ve
 
 [![CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br)
 
-© 2026 Cecilia Moronari Leite. Licenciado sob [Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br) (veja o arquivo [LICENSE](LICENSE)).
+© 2026 Cecilia Leite. Licenciado sob [Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br) (veja o arquivo [LICENSE](LICENSE)).
 
 - ✅ Use, copie, modifique e compartilhe à vontade, dando o crédito à autora.
 - ✅ Versões modificadas devem ser distribuídas sob esta mesma licença.
